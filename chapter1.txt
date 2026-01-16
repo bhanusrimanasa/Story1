@@ -1,0 +1,3 @@
+hello,i donnt know what im doing
+git init
+git --version
