@@ -1,0 +1,1 @@
+hello,i knew a little bit about git,it is used for version control
