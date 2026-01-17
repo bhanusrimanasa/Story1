@@ -1,3 +1,4 @@
-hello,i donnt know what im doing
+hello,i donnt know what im doing,fwefefesfef
 git init
 git --version
+helloo
